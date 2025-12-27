@@ -1,0 +1,5 @@
+n = int(input("enter n value : "))
+k1=int(input("enter k1 value : "))
+k2=int(input("enter k2 value : "))
+r=(((n*k2%5)**k1)%70000000001)
+print(r)
